@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product WebSite</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cont">
+      <div class="prod">
+        <div class="gall">
+          <img src="image1.png" id="pimg" />
+          <div class="controls">
+            <span class="btn a"></span>
+            <span class="btn"></span>
+            <span class="btn"></span>
+        </div>
+        </div>
+        <div class="det">
+          <h1>Casual T shirt</h1>
+          <h2>24.99$</h2>
+          <h3>30% OFF</h3>
+          <p>
+            A white casual T-shirt with sleek black stripes, lightweight cotton
+            fabric, perfect for everyday wear. Comfortable fit, versatile style,
+            ideal for casual outings or relaxed gatherings.
+          </p>
+          <form>
+            <div class="size">
+              <p>Size:</p>
+              <label for="small">
+                <input type="radio" name="size" id="small" />
+                <span>S</span>
+              </label>
+              <label for="medium">
+                <input type="radio" name="size" id="medium" />
+                <span>M</span>
+              </label>
+              <label for="large">
+                <input type="radio" name="size" id="large" />
+                <span>L</span>
+              </label>
+              <label for="XL">
+                <input type="radio" name="size" id="XL" />
+                <span>XL</span>
+              </label>
+              <label for="XXL">
+                <input type="radio" name="size" id="XXL" />
+                <span>XXL</span>
+              </label>
+            </div>
+            <div class="color">
+              <p>Color:</p>
+              <label for="white">
+                <input type="radio" name="color" id="white" />
+                <span class="color1"></span>
+              </label>
+              <label for="black">
+                <input type="radio" name="color" id="black" />
+                <span class="color2"></span>
+              </label>
+              <label for="grey">
+                <input type="radio" name="color" id="grey" />
+                <span class="color3"></span>
+              </label>
+              <label for="blue">
+                <input type="radio" name="color" id="blue" />
+                <span class="color4"></span>
+              </label>
+            </div>
+            <div class="quan">
+              <p>Quantity</p>
+              <input type="number" value="1" />
+            </div>
+            <button>Buy Now</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
